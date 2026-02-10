@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>지리는 철학 | 5권의 혁명</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans KR', sans-serif;
+            background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 100%);
+            color: #ffffff;
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        h1 {
+            font-size: 3.5rem;
+            font-weight: 900;
+            text-align: center;
+            margin-bottom: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .subtitle {
+            text-align: center;
+            font-size: 1.2rem;
+            color: #a0a0a0;
+            margin-bottom: 60px;
+        }
+        
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        
+        .card {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 20px;
+            padding: 40px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(135deg, rgba(102, 126, 234, 0.1) 0%, rgba(118, 75, 162, 0.1) 100%);
+            opacity: 0;
+            transition: opacity 0.3s;
+        }
+        
+        .card:hover::before {
+            opacity: 1;
+        }
+        
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(102, 126, 234, 0.3);
+            border-color: rgba(102, 126, 234, 0.5);
+        }
+        
+        .card-title {
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin-bottom: 15px;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .card-author {
+            font-size: 1rem;
+            color: #a0a0a0;
+            margin-bottom: 20px;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .card-teaser {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            color: #e0e0e0;
+            margin-bottom: 20px;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .card-tag {
+            display: inline-block;
+            padding: 8px 16px;
+            background: rgba(102, 126, 234, 0.2);
+            border-radius: 20px;
+            font-size: 0.9rem;
+            color: #667eea;
+            position: relative;
+            z-index: 1;
+        }
+        
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>지리는 철학</h1>
+        <p class="subtitle">읽지 않았지만 쌓을 수 있는 5권의 혁명</p>
+        
+        <div class="grid">
+            <a href="nietzsche.html">
+                <div class="card">
+                    <h2 class="card-title">니체 비극의 탄생</h2>
+                    <p class="card-author">프리드리히 니체</p>
+                    <p class="card-teaser">"디오니소스의 열광과 아폴론의 꿈 — 비극은 삶의 고통을 긍정하는 예술이다"</p>
+                    <span class="card-tag">🔥 혼돈 속 창조</span>
+                </div>
+            </a>
+            
+            <a href="heidegger.html">
+                <div class="card">
+                    <h2 class="card-title">하이데거 존재와 시간</h2>
+                    <p class="card-author">마르틴 하이데거</p>
+                    <p class="card-teaser">"우리는 죽음을 향해 던져진 존재다 — 유한성이 본질을 드러낸다"</p>
+                    <span class="card-tag">⏳ 시간의 본질</span>
+                </div>
+            </a>
+            
+            <a href="levinas.html">
+                <div class="card">
+                    <h2 class="card-title">레비나스 전체성과 무한</h2>
+                    <p class="card-author">엠마누엘 레비나스</p>
+                    <p class="card-teaser">"타자의 얼굴이 나를 인질로 잡는다 — 책임은 선택이 아니라 존재의 조건"</p>
+                    <span class="card-tag">👤 타자의 윤리</span>
+                </div>
+            </a>
+            
+            <a href="deleuze.html">
+                <div class="card">
+                    <h2 class="card-title">들뢰즈&가타리 천개의 고원</h2>
+                    <p class="card-author">질 들뢰즈, 펠릭스 가타리</p>
+                    <p class="card-teaser">"나무가 아니라 뿌리줄기처럼 사고하라 — 위계 없이, 중심 없이, 자유롭게"</p>
+                    <span class="card-tag">🌿 리좀의 사유</span>
+                </div>
+            </a>
+            
+            <a href="kuhn.html">
+                <div class="card">
+                    <h2 class="card-title">토머스 쿤 과학 혁명의 구조</h2>
+                    <p class="card-author">토머스 쿤</p>
+                    <p class="card-teaser">"진리는 발견되는 게 아니라 전환된다 — 기존 틀을 벗어나야 혁신이 일어난다"</p>
+                    <span class="card-tag">🔄 패러다임 전환</span>
+                </div>
+            </a>
+        </div>
+    </div>
+</body>
+</html>
